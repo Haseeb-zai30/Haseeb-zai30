@@ -1,109 +1,87 @@
-# Hi there 👋 I'm Muhammad Haseeb
+# Muhammad Haseeb
+### Computer Systems Engineering | Embedded Firmware & IoT
 
-🎓 Computer Systems Engineering Student at UET Peshawar
+Computer Systems Engineering student at UET Peshawar with hands-on experience in embedded systems, microcontroller programming, peripheral interfacing, and intelligent IoT applications.
 
-I enjoy building intelligent systems that combine **Artificial Intelligence**, **Embedded Systems**, **IoT**, and **Cloud Computing** to solve real-world problems.
+Interested in developing reliable, resource-constrained embedded systems through low-level programming, hardware-software integration, and firmware development.
 
----
+### Technical Skills
 
-## 🚀 About Me
+**Embedded Systems & Firmware**
+- C, C++, Embedded C
+- ESP32, MSP430, Arduino
+- GPIO, PWM, UART, SPI, I2C
+- Sensor Interfacing and Data Acquisition
+- Microcontroller Programming
+- Interrupts and Timer Fundamentals
 
-- 🎯 Passionate about AI, Embedded Systems, TinyML, FPGA, and IoT
-- 🔬 Currently working on Embedded AI and Intelligent Systems
-- 💻 Interested in Computer Vision, Edge AI, Robotics, and Cloud Technologies
-- 🌱 Continuously learning modern software engineering and system design
-- 🤝 Open to internships, research collaborations, and open-source contributions
+**Digital Hardware**
+- Verilog HDL
+- FPGA Development
+- Digital Logic Design
+- Hardware Simulation
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-- C/C++
-- Python
-- PHP
-- JavaScript
-- SQL
-
-### Frameworks & Technologies
-- Laravel
-- Flask
-- Bootstrap
-- OpenCV
-- MySQL
+**Development Tools**
 - Git & GitHub
-
-### Embedded & Hardware
-- MSP430
-- FPGA (Verilog)
-- UART, SPI, I²C
-- ARM Fundamentals
-- Embedded C
-
-### Cloud & Tools
-- AWS (Learning)
-- Linux
-- Docker (Learning)
 - VS Code
-- MATLAB
+- Arduino IDE
+- PlatformIO
+- Proteus
+- Wokwi
+- Xilinx Vivado
+
+**Programming & Software**
+- Python, JavaScript, PHP
+- Flask, Laravel
+- MySQL / MariaDB
+- OpenCV
+
+### Featured Embedded Systems Projects
+
+**1. MSP430 UART Communication System**
+- Implemented UART communication between two MSP430F249 microcontrollers.
+- Configured serial communication using 1 MHz SMCLK and 9600 baud.
+- Integrated LCD interfacing and microcontroller communication.
+
+**2. ESP32 Edge AI Refrigerator Monitoring System**
+- Developed an IoT-based environmental monitoring prototype using ESP32.
+- Integrated DHT22 and LDR sensors for data acquisition.
+- Explored machine-learning-based anomaly detection using sensor telemetry.
+
+**3. ESP32 Ultrasonic Monitoring System**
+- Developed an ultrasonic distance-monitoring platform.
+- Integrated HC-SR04 ultrasonic sensor with an ST7735 TFT display.
+- Implemented sensor reading and display functionality.
+
+**4. Bluetooth-Controlled Robotics**
+- Developed an ESP32-based mobile robotics platform.
+- Integrated Bluetooth communication and L298N motor driver.
+- Implemented motor direction and speed control.
+
+**5. FPGA Arkanoid Game**
+- Designed a digital game using Verilog HDL.
+- Worked with FPGA-based digital logic and hardware simulation.
+
+### Other Technical Projects
+- AI-powered prompt and project repository using Flask and MariaDB.
+- Computer vision and machine-learning applications.
+- Data analytics and visualization projects.
+
+### Areas of Interest
+- Embedded Firmware Engineering
+- ARM Cortex-M Microcontrollers
+- RTOS and Real-Time Embedded Systems
+- Peripheral Driver Development
+- Edge AI and TinyML
+- IoT and Sensor Networks
+- Digital Design and Verification
+
+### Connect With Me
+
+- **Portfolio:** https://haseeb-zai30.github.io/portfolio
+- **GitHub:** https://github.com/Haseeb-zai30
+- **LinkedIn:** https://linkedin.com/in/muhammad-haseeb-01a121344/
 
 ---
 
-## 📌 Featured Projects
-
-### 🧠 Mental Health Portal
-A full-stack Laravel web application with appointment management, therapist dashboard, session notes, and secure authentication.
-
-### ⚡ SynPrompt
-An AI-powered Prompt & Project Repository for organizing, searching, and managing prompts across multiple LLMs.
-
-### 🎮 FPGA Arkanoid Game
-Classic Arkanoid game implemented on FPGA using Verilog.
-
-### 🔌 MSP430 UART Communication
-Designed and implemented UART-based serial communication using MSP430 microcontrollers.
-
-### 📊 Data Analysis Projects
-Exploratory Data Analysis and visualization using Python.
-
----
-
-## 🌱 Currently Learning
-
-- Embedded AI
-- TinyML
-- AWS Cloud Computing
-- Computer Vision
-- Edge AI
-- System Design
-
----
-
-## 📫 Connect With Me
-
-📧 **Email:** mohdhaseb2004@gmail.com
-
-🌐 **Portfolio:**  
-https://haseeb-zai30.github.io/portfolio/
-
-💼 **LinkedIn:** 
-https://www.linkedin.com/in/muhammad-haseeb-01a121344/
-
----
-
-## ⚡ Fun Fact
-
-I enjoy transforming engineering concepts into practical products by combining software, hardware, and AI.
-
----
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-
-
-![](https://github-readme-stats.vercel.app/api?username=Haseeb-zai30&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Haseeb-zai30&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Haseeb-zai30&theme=tokyonight&hide_border=true)
-
-![](https://komarev.com/ghpvc/?username=Haseeb-zai30&style=for-the-badge)
+*Building intelligent systems at the intersection of hardware and software.*
